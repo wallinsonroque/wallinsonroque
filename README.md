@@ -5,7 +5,7 @@ Currently focused on Java Backend development, studying and building projects wi
 
 ***
 
-💼 Support Analyst at NTT DATA. [NttData](https://br.nttdata.com/)
+💼 Support Analyst at NTT DATA [NttData](https://br.nttdata.com/)
 
 ***
 
